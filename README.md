@@ -61,3 +61,4 @@
 - quorum
 - verbatim
 - gumption
+- yearning
